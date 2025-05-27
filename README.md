@@ -19,7 +19,7 @@ eficiência, cobertura e colaboração em equipe.
 - Java + Selenium + Cucumber (Web)
 - Cypress (JavaScript/TypeScript)
 - RestAssured e Postman (API)
-- JUnit | TestNG | Allure Reports
+- JUnit | TestNG 
 
 🗃️ **Bancos de Dados**
 - MySQL | PostgreSQL
@@ -28,7 +28,7 @@ eficiência, cobertura e colaboração em equipe.
 🔧 **Versionamento e Integração**
 - Git & GitHub (Branches, Pull Requests, Merge)
 - GitHub Actions (CI para rodar testes automatizados)
-- Jira (Kanban + Scrum)
+- Jira | Azure (Kanban + Scrum)
 
 💼 **Outras Skills**
 - Colaboração com devs para correção de bugs

@@ -19,10 +19,11 @@ eficiência, cobertura e colaboração em equipe.
 - Java + Selenium + Cucumber (Web)
 - Cypress (JavaScript/TypeScript)
 - RestAssured e Postman (API)
-- JUnit | TestNG 
+- JUnit | TestNG
+- Karate DSL
 
 🗃️ **Bancos de Dados**
-- MySQL | PostgreSQL
+- MySQL | PostgreSQL | MongoDB| DBeaver
 - Consultas SQL para validação de dados
 
 🔧 **Versionamento e Integração**
@@ -34,6 +35,9 @@ eficiência, cobertura e colaboração em equipe.
 - Colaboração com devs para correção de bugs
 - Escrita de cenários BDD com Gherkin
 - Criação de documentação técnica
+- Aplicação de técnicas de testes
+- Estimativa de tempo para alinhamento de entrega do produto
+- Colaboração com refinamento visando a experiencia do usuário 
 
 
 🛠️ Alguns Projetos
@@ -53,6 +57,7 @@ Cypress + JavaScript
  🧪🔹 **Conhecimento de Estudos**
 - Testes de Performance (JMeter, k6)
 - Testes Mobile (Appium, Detox)
+- Teste Mobile com Maestro
 
 ## 📫 Contato
 
